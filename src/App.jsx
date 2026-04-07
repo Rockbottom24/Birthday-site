@@ -58,7 +58,7 @@ export default function App() {
   if (step === 0) {
     return (
       <div className="entry">
-        <h1>🎂 Happy Birthday Sister 🎂</h1>
+        <h1>🎂 Happy Birthday Chinni pillaaaaa 🐻 🎂</h1>
 
         <div style={{ position: "relative", display: "flex", justifyContent: "center",transform:`translate(${pos.x}px, ${pos.y}px)`, transition: "transform 0.3s ease" }}>
           
@@ -97,7 +97,7 @@ export default function App() {
 
         </div>
 
-        <p>Click to cut the cake 🎉</p>
+        <p>Click on cake to cut the cake 🎉</p>
       </div>
     );
   }
@@ -169,7 +169,7 @@ export default function App() {
   if (step === 3) {
     return (
       <div className="scene">
-        <h1>Hey Sister 💖</h1>
+        <h1>Hey Chinni pillaaa 💖</h1>
         <p className="typing-real">{text}</p>
         <button onClick={() => setStep(4)}>Next ➡️</button>
       </div>
